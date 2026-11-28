@@ -8,9 +8,9 @@
     "backend"
   ],
   "scripts": {
-    "dev:frontend": "pnpm --filter frontend dev",
-    "dev:backend": "pnpm --filter backend dev",
-    "build": "pnpm --filter sdk build && pnpm --filter frontend build && pnpm --filter backend build",
+    "dev:frontend": "node init && pnpm --filter frontend dev",
+    "dev:backend": "node init && pnpm --filter backend dev",
+    "build": "node init && pnpm --filter sdk build && pnpm --filter frontend build && pnpm --filter backend build",
     "lint": "eslint ."
   },
   "devDependencies": {
